@@ -1,0 +1,9 @@
+body { font-family: Arial, sans-serif; margin:0; padding:0; background:#f7f7f7; }
+header{background:#004080;color:white;padding:1rem}
+header h1{margin:0;font-size:1.2rem}
+nav a{color:white;margin-right:1rem;text-decoration:none}
+main{padding:1rem}
+footer{padding:0.5rem;text-align:center;color:#666}
+table{width:100%;border-collapse:collapse;margin-top:1rem}
+table, th, td{border:1px solid #ddd;padding:8px;text-align:left}
+form button{padding:6px 10px}

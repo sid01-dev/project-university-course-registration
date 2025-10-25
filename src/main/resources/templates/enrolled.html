@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" th:replace="layout :: content">
+<section>
+  <h2>My Courses</h2>
+  <p>Credits: <span th:text="${currentCredits}"></span> / <span th:text="${creditLimit}"></span></p>
+  <ul>
+    <li th:each="e : ${enrollments}" th:text="${e.course.code + ' - ' + e.course.title + ' (' + e.course.credits + ' credits)'}"></li>
+  </ul>
+</section>
+</html>

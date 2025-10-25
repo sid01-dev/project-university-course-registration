@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" th:replace="layout :: content">
+<section>
+  <p>Welcome to the Course Registration demo.</p>
+  <h2>Available Courses</h2>
+  <table>
+    <tr><th>Code</th><th>Title</th><th>Credits</th><th>Capacity</th></tr>
+    <tr th:each="c : ${courses}">
+      <td th:text="${c.code}"></td>
+      <td th:text="${c.title}"></td>
+      <td th:text="${c.credits}"></td>
+      <td th:text="${c.capacity}"></td>
+    </tr>
+  </table>
+</section>
+</html>

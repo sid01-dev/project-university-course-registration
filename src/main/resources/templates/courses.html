@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" th:replace="layout :: content">
+<section>
+  <h2>Courses</h2>
+  <p>Credits: <span th:text="${currentCredits}"></span> / <span th:text="${creditLimit}"></span></p>
+  <table>
+    <tr><th>Code</th><th>Title</th><th>Credits</th><th>Capacity</th><th>Enrolled</th><th>Action</th></tr>
+    <tr th:each="c : ${courses}">
+      <td th:text="${c.code}"></td>
+      <td th:text="${c.title}"></td>
+      <td th:text="${c.credits}"></td>
+      <td th:text="${c.capacity}"></td>
+      <td th:text="${@enrollmentService.enrolledCount(c)}"></td>
+      <td>
+        <form method="post" th:action="@{'/enroll/' + ${c.id}}">
+
+          <button type="submit">Enroll</button>
+
+        </form>
+      </td>
+    </tr>
+  </table>
+</section>
+</html>
